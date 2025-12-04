@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: hap-agent
+Version: 0.1.0
+Summary: Python SDK for HTTP Agent Profile (HAP) gateway
+Author-email: Sanat Dhir <you@example.com>
+Project-URL: Homepage, https://agentpassporthq.com
+Project-URL: Source, https://github.com/your-org/hap-agent-python
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: requests
+Requires-Dist: ecdsa
+
+# hap-agent (Python SDK)
+
+Python SDK for the HTTP Agent Profile (HAP) gateway.
+
+- Signs requests with your agent’s private key
+- Sends `Sec-Client-Class: agent` + HAP headers
+- Handles 402 Payment Required + credits + autopay

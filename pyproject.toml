@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hap-agent"
+version = "0.1.0"
+description = "Python SDK for HTTP Agent Profile (HAP) gateway"
+authors = [
+  { name = "Sanat Dhir", email = "you@example.com" }
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "requests",
+  "ecdsa",
+]
+
+[project.urls]
+Homepage = "https://agentpassporthq.com"
+Source = "https://github.com/your-org/hap-agent-python"
